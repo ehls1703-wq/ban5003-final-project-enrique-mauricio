@@ -1,0 +1,2 @@
+model,training_orders,test_orders,orders_selected,low_reviews_found,precision_at_10_pct,recall_at_10_pct,historical_baseline,test_baseline,lift_vs_test_baseline,roc_auc
+Logistic Regression,76665,19167,1916,366,0.19102296450939457,0.19730458221024258,0.128,0.09678092554912089,1.973766663477933,0.5785344973618785
